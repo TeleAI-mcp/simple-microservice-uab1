@@ -1,2 +1,3 @@
-# simple-microservice-uab1
-A microservice architecture for modern development workflows
+# Simple Microservice Uab1
+
+A microservice architecture for modern development workflows.
